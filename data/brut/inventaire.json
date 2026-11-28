@@ -1,0 +1,48 @@
+{
+ "genere_le": "2026-11-28T10:38:25",
+ "controle": "24af416399f3943f",
+ "composants": [
+  {
+   "produit": "nginx",
+   "libelle": "Serveur Web nginx",
+   "version": "1.24.0",
+   "serveur": "srv-web-01",
+   "exposition": "Internet"
+  },
+  {
+   "produit": "python",
+   "libelle": "Python (application de la boutique)",
+   "version": "3.9.21",
+   "serveur": "srv-fichiers",
+   "exposition": "interne"
+  },
+  {
+   "produit": "php",
+   "libelle": "PHP (ancien site vitrine)",
+   "version": "8.1.33",
+   "serveur": "srv-web-01",
+   "exposition": "Internet"
+  },
+  {
+   "produit": "openssl",
+   "libelle": "Bibliothèque OpenSSL",
+   "version": "3.0.17",
+   "serveur": "srv-web-01",
+   "exposition": "Internet"
+  },
+  {
+   "produit": "redis",
+   "libelle": "Cache Redis",
+   "version": "8.2.1",
+   "serveur": "srv-web-01",
+   "exposition": "Internet"
+  },
+  {
+   "produit": "wordpress",
+   "libelle": "WordPress (blog)",
+   "version": "6.2.6",
+   "serveur": "srv-blog",
+   "exposition": "Internet"
+  }
+ ]
+}

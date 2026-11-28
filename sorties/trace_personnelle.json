@@ -1,0 +1,33 @@
+{
+ "requetes": 85,
+ "debut": "2026-11-27T21:26:34+01:00",
+ "fin": "2026-11-28T10:38:25+01:00",
+ "ip": [
+  "127.0.0.1"
+ ],
+ "user_agents": {
+  "ObservatoireWouri/1.0 (+E0000; etudiant-keyce)": 36,
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0": 26,
+  "ObservatoireWouri/1.0 (+E0000; ton@courriel)": 22,
+  "ObservatoireWouri/1.0 (+E0000; tuteur)": 1
+ },
+ "statuts": {
+  "200": 80,
+  "302": 5
+ },
+ "reponses_429": 0,
+ "debit_max_min": 24,
+ "debit_max_s": 2,
+ "pages": {
+  "/catalogue/page-N.html": 29,
+  "/connexion": 10,
+  "/dsi/": 8,
+  "/compte": 6,
+  "/dsi/api/inventaire": 6,
+  "/dsi/journaux/incident-N-N-N.log": 6,
+  "/dsi/inventaire": 5,
+  "/dsi/journaux/": 5
+ },
+ "signale_par_ma_regle": false,
+ "seuil_regle": 60
+}

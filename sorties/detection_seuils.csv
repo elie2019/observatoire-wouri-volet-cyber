@@ -1,0 +1,9 @@
+﻿seuil_req_par_min;robot_detecte;delai_detection_s;requetes_robot_bloquees;requetes_robot_total;taux_blocage_robot_%;ip_faux_positifs;ip_legitimes;taux_fp_ip_%;requetes_legitimes_bloquees;requetes_legitimes;taux_fp_requetes_%;familles_faux_positifs;exemples_fp
+5;True;0.0;22471;22506;99.84;0;392;0.0;0;1355;0.0;[];[]
+10;True;2.0;22436;22506;99.69;0;392;0.0;0;1355;0.0;[];[]
+15;True;3.0;22401;22506;99.53;0;392;0.0;0;1355;0.0;[];[]
+20;True;3.0;22366;22506;99.38;0;392;0.0;0;1355;0.0;[];[]
+30;True;6.0;22296;22506;99.07;0;392;0.0;0;1355;0.0;[];[]
+60;True;12.0;22086;22506;98.13;0;392;0.0;0;1355;0.0;[];[]
+120;True;24.0;21666;22506;96.27;0;392;0.0;0;1355;0.0;[];[]
+240;True;45.0;20826;22506;92.54;0;392;0.0;0;1355;0.0;[];[]

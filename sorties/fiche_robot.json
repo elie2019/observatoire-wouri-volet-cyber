@@ -1,0 +1,39 @@
+{
+ "ip": "102.64.136.167",
+ "user_agent": "Go-http-client/2.0",
+ "nb_user_agents": 1,
+ "debut": "2026-11-03T12:23:00+01:00",
+ "fin": "2026-11-03T13:31:59+01:00",
+ "duree_min": 69.0,
+ "requetes": 22506,
+ "debit_moyen_min": 326.3,
+ "debit_max_min": 348,
+ "debut_pic": "2026-11-03T12:55:37+01:00",
+ "debit_max_s": 6,
+ "pages_visees": {
+  "/catalogue/page-N.html": 22506
+ },
+ "numeros_de_page": "1 à 20 (20 pages distinctes)",
+ "pages_les_plus_demandees": {
+  "/catalogue/page-16.html?tri=note": 408,
+  "/catalogue/page-9.html?tri=titre": 407,
+  "/catalogue/page-19.html?tri=titre": 405,
+  "/catalogue/page-10.html?tri=titre": 404,
+  "/catalogue/page-15.html?tri=prix": 403
+ },
+ "statuts": {
+  "200": 17697,
+  "429": 4088,
+  "503": 721
+ },
+ "part_statique": 0.0,
+ "referer_vide": 1.0,
+ "identification": {
+  "debit_max_min": 348,
+  "mediane_ip": 2,
+  "second_ip": "41.202.1.126",
+  "second_debit": 5,
+  "valeur_aberrante": true
+ },
+ "usurpation": "ne se réclame d'aucun robot connu"
+}

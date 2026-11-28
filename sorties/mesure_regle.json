@@ -1,0 +1,34 @@
+{
+ "avec_liste_blanche": {
+  "seuil_req_par_min": 60,
+  "robot_detecte": true,
+  "delai_detection_s": 12.0,
+  "requetes_robot_bloquees": 22086,
+  "requetes_robot_total": 22506,
+  "taux_blocage_robot_%": 98.13,
+  "ip_faux_positifs": 0,
+  "ip_legitimes": 392,
+  "taux_fp_ip_%": 0.0,
+  "requetes_legitimes_bloquees": 0,
+  "requetes_legitimes": 1355,
+  "taux_fp_requetes_%": 0.0,
+  "familles_faux_positifs": [],
+  "exemples_fp": []
+ },
+ "sans_liste_blanche": {
+  "seuil_req_par_min": 60,
+  "robot_detecte": true,
+  "delai_detection_s": 12.0,
+  "requetes_robot_bloquees": 22086,
+  "requetes_robot_total": 22506,
+  "taux_blocage_robot_%": 98.13,
+  "ip_faux_positifs": 0,
+  "ip_legitimes": 392,
+  "taux_fp_ip_%": 0.0,
+  "requetes_legitimes_bloquees": 0,
+  "requetes_legitimes": 1355,
+  "taux_fp_requetes_%": 0.0,
+  "familles_faux_positifs": [],
+  "exemples_fp": []
+ }
+}
